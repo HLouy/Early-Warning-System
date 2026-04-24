@@ -1,0 +1,25 @@
+# Data files
+*.csv
+*.csv.gz
+*.parquet
+
+# Model artifacts and logs
+/deploy_model/
+autogluon/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment files
+.env
+
+# IDE and OS-specific
+.idea/
+.vscode/
+.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
